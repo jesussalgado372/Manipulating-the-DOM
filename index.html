@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manipulating the DOM</title>
+    <link rel="stylesheet" href="/styles/styles.css" />
+  </head>
+  <body>
+    <!-- Header for the DOM -->
+    <header>
+    <h1 id="page-title">Manipulating the DOM</h1>
+    <p id="sub-title">Click the button below to see the DOM in action</p>
+    </header>
+
+    <!-- For the controls -->
+    <div class="controls">
+      <button id="change-title-btn">Change Title Text</button>
+      <button id="color-btn">Random Background Color</button>
+      <button id="add-card-btn">Add Card</button>
+      <button id="clear-cards-btn">Clear All Cards</button>
+      <button id="toggle-background-btn">Toggle background image</button>
+      <button id="music-toggle-btn">Toggle music</button>
+      <button id="increase-font-btn">Increase Font Size</button>
+      <button id="reset-page-btn">Reset Page</button>
+    </div>
+
+    <!-- Inputs for card creation -->
+    <div>
+      <input id="custom-text-input" placeholder="Custom card text" />
+      <button id="add-custom-card-btn">Add Custom Card</button>
+    </div>
+
+    <div id="cards-container"></div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
